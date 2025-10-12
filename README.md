@@ -1,2 +1,3 @@
-# ruby_projects
+# Ruby Projects
 ## Caesar Cipher
+## Sub Strings
