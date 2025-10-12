@@ -1,8 +1,8 @@
 def caesar_cipher
   puts "What words do you want to cipher?\n"
-  words = gets.downcase.chomp
+  words = gets.to_s.downcase.chomp
   puts "Do you want to shift to left or right?\n"
-  shift = gets.downcase.chomp
+  shift = gets.to_s.downcase.chomp
   puts "How many steps do you want?\n"
   key = gets.to_i
 
